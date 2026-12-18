@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="bn"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BCS ৬ মাসের স্টাডি ট্র্যাকার</title>
+<meta name="claude:search" content="বাংলা ভাষায় BCS প্রস্তুতির ৬ মাসের স্টাডি ট্র্যাকার। টপিক সম্পন্ন করা, দৈনিক পড়ার ঘণ্টা লগ, প্রতিটি টপিকের ডেডলাইন, অগ্রগতির শতকরা হিসাব ও কুইজ আছে। ড্যাশবোর্ড ও চেকলিস্ট স্টাইলের পরিষ্কার ডিজাইন।">
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--tx:#1b2030;--mu:#6b7385;--ln:#e5e8f0;--ac:#4f46e5;--ok:#16a34a;--bad:#dc2626;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1118;--card:#171b26;--tx:#eef0f6;--mu:#9aa2b5;--ln:#272d3d;--ac:#818cf8}}
+:root[data-theme="dark"]{--bg:#0e1118;--card:#171b26;--tx:#eef0f6;--mu:#9aa2b5;--ln:#272d3d;--ac:#818cf8}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:"Hind Siliguri","Noto Sans Bengali",system-ui,sans-serif;line-height:1.5}
+main{max-width:860px;margin:auto;padding:14px}
+h1{font-size:20px;margin:6px 0 2px}.sub{color:var(--mu);font-size:13px;margin-bottom:12px}
+nav{display:flex;gap:6px;overflow-x:auto;margin-bottom:14px}
+nav button,.btn{border:1px solid var(--ln);background:var(--card);color:var(--tx);padding:8px 14px;border-radius:20px;font:inherit;font-size:14px;white-space:nowrap;cursor:pointer}
+nav button.on,.btn.p{background:var(--ac);color:#fff;border-color:var(--ac)}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:14px;padding:14px;margin-bottom:12px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}@media(min-width:600px){.grid.g4{grid-template-columns:repeat(4,1fr)}}
+.stat b{display:block;font-size:22px}.stat span{font-size:12px;color:var(--mu)}
+.bar{height:10px;background:var(--ln);border-radius:6px;overflow:hidden}.bar i{display:block;height:100%;border-radius:6px}
+.row{display:flex;justify-content:space-between;gap:8px;align-items:center}
+.t{display:flex;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--ln)}.t:last-child{border:0}
+.t input{width:20px;height:20px;flex:none}.t .n{flex:1}.t small{color:var(--mu);display:block;font-size:12px}
+.t.d .n{text-decoration:line-through;color:var(--mu)}
+.chip{font-size:11px;padding:2px 8px;border-radius:10px;background:var(--ln);color:var(--mu);white-space:nowrap}.chip.bad{background:#dc262622;color:var(--bad)}.chip.ok{background:#16a34a22;color:var(--ok)}
+h3{margin:14px 0 4px;font-size:15px}h2{font-size:16px;margin:0 0 8px}
+input[type=number],input[type=date],select{font:inherit;padding:8px;border:1px solid var(--ln);border-radius:8px;background:var(--bg);color:var(--tx);width:100%}
+label{font-size:13px;color:var(--mu)}
+.chart{display:flex;align-items:flex-end;gap:4px;height:110px}.chart div{flex:1;background:var(--ac);border-radius:4px 4px 0 0;min-height:2px;position:relative}
+.opt{display:block;width:100%;text-align:left;margin:6px 0;padding:11px;border:1px solid var(--ln);border-radius:10px;background:var(--bg);color:var(--tx);font:inherit;cursor:pointer}
+.opt.ok{border-color:var(--ok);background:#16a34a22}.opt.bad{border-color:var(--bad);background:#dc262622}
+</style></head><body><main>
+<h1>📚 BCS প্রস্তুতি – ৬ মাসের ট্র্যাকার</h1>
+<div class="sub" id="sub"></div>
+<nav id="nav"></nav><div id="v"></div><div id="mcq"></div></main>
+<script>
+const bn=n=>String(n).replace(/\d/g,d=>'০১২৩৪৫৬৭৮৯'[d]),r1=x=>bn(Math.round(x*10)/10),MO=['জানু','ফেব্রু','মার্চ','এপ্রিল','মে','জুন','জুলাই','আগস্ট','সেপ্টে','অক্টো','নভে','ডিসে'];
+const S=[
+{n:'ইংরেজি',c:'#3b82f6',h:90,g:[['English Master',['Parts of Speech','Noun, Pronoun, Adjective, Verb, Adverb','Tense','Sequence of Tense','Subject-Verb Agreement','Right Form of Verbs','Voice','Narration','Conditional Sentences','Subjunctive','Preposition','Appropriate Preposition','Modifiers','Clauses','Phrases','Vocabulary – High Frequency Words','Synonyms & Antonyms','Idioms & Phrases','Group Verbs']]]},
+{n:'বাংলা ব্যাকরণ',c:'#ec4899',h:60,g:[['বাংলা অগ্রদূত',['ধ্বনি প্রকরণ','বর্ণ প্রকরণ','ণত্ব বিধান','ষত্ব বিধান','বানান শুদ্ধিকরণ','বাংলা একাডেমির বানান নিয়ম','উপসর্গ','অনুসর্গ','প্রত্যয়','সমাস','পদ প্রকরণ','কারক ও বিভক্তি','বাক্যের রূপান্তর','বাচ্য','উক্তি']]]},
+{n:'গণিত',c:'#f59e0b',h:100,g:[['পাটিগণিত',['শতকরা','অনুপাত ও সমানুপাত','লাভ ও ক্ষতি','সুদকষা','সময় ও কাজ','নল ও চৌবাচ্চা','নৌকা ও স্রোত','গড়','ঐকিক নিয়ম']],['বীজগণিত',['সূচক','লগারিদম','উৎপাদক','বীজগাণিতিক সূত্র','সরল সমীকরণ','দ্বিঘাত সমীকরণ','অসমতা','সমান্তর ধারা','গুণোত্তর ধারা']],['জ্যামিতি ও পরিমিতি',['ত্রিভুজ','চতুর্ভুজ','বৃত্তের মৌলিক উপপাদ্য','ক্ষেত্রফলের সূত্র','আয়তনের সূত্র']]]},
+{n:'বাংলাদেশ বিষয়াবলি',c:'#10b981',h:60,g:[['বাংলাদেশের সংবিধান',['সংবিধানের প্রস্তাবনা','সংবিধানের প্রথম ভাগ','সংবিধানের দ্বিতীয় ভাগ','তৃতীয় ভাগ – মৌলিক অধিকার','চতুর্থ ভাগ – নির্বাহী বিভাগ','আইনসভা','বিচার বিভাগ','নির্বাচন কমিশন','সরকারি কর্ম কমিশন (PSC)','সংবিধানের ১ম–১১তম ভাগ','প্রধান সাংবিধানিক সংশোধনীসমূহ']],['ঐতিহাসিক পটভূমি',['১৯৪৭ সালের দেশভাগ','১৯৪৭–১৯৭১ গুরুত্বপূর্ণ ঘটনাবলি','ভাষা আন্দোলন','ছয় দফা আন্দোলন','গণ-অভ্যুত্থান','১৯৭০ সালের নির্বাচন','মুক্তিযুদ্ধ','গুরুত্বপূর্ণ তারিখ ও দলিলপত্র']],['ভৌগোলিক ও প্রশাসনিক কাঠামো',['বাংলাদেশের বিভাগ','বাংলাদেশের সীমান্ত','নদ-নদী','জলবায়ু','প্রাকৃতিক দুর্যোগ','বাংলাদেশের মৌলিক মানচিত্র']]]},
+{n:'আন্তর্জাতিক বিষয়াবলি',c:'#8b5cf6',h:50,g:[['আন্তর্জাতিক সংস্থা',['জাতিসংঘ (UN)','জাতিসংঘের অঙ্গসংস্থা','বিশ্বব্যাংক (World Bank)','IMF','WTO','OIC','ASEAN','BIMSTEC','SAARC']],['কূটনৈতিক পরিভাষা ও চুক্তি',['আন্তর্জাতিক সনদ','জলবায়ু চুক্তি','সীমারেখা','আন্তর্জাতিক প্রণালি']],['বৈশ্বিক মানচিত্র',['মহাদেশ','সাগর ও মহাসাগর','গুরুত্বপূর্ণ ভৌগোলিক অবস্থান','কৌশলগত চোকপয়েন্ট']]]}];
+const Q=[
+['0-0-2','I have been living here ___ 2015.',['since','for','from','during'],0],['0-0-2','By next year he ___ his degree.',['will finish','will have finished','finishes','finished'],1],
+['0-0-4','Neither of the boys ___ present.',['are','were','is','have'],2],['0-0-4','The news ___ true.',['are','is','were','have been'],1],
+['0-0-5','He is used to ___ early.',['rise','rising','rose','rises'],1],['0-0-6','Active of "The work was done by him":',['He did the work','He does the work','He has done the work','He was doing the work'],0],
+['0-0-7','He said, "I am ill." Indirect:',['He said that he was ill','He said that I am ill','He said that he is ill','He told that he was ill'],0],['0-0-8','If I were a bird, I ___ fly.',['will','would','can','shall'],1],
+['0-0-10','He is senior ___ me.',['than','to','from','of'],1],['0-0-11','Congratulations ___ your success.',['for','on','at','with'],1],
+['0-0-15','Meaning of "ephemeral":',['short-lived','eternal','huge','hidden'],0],['0-0-16','Synonym of "candid":',['frank','secret','rude','shy'],0],['0-0-16','Antonym of "benevolent":',['kind','malevolent','generous','gentle'],1],
+['0-0-17','"To break the ice" means:',['to start a conversation in an awkward situation','to destroy something','to feel cold','to be angry'],0],['0-0-18','"Look after" means:',['search','take care of','despise','wait'],1],
+['1-0-0','বাংলা মৌলিক স্বরধ্বনি কয়টি?',['৭','১১','১০','১৪'],0],['1-0-1','বাংলা বর্ণমালায় ব্যঞ্জনবর্ণ কয়টি (বাংলা একাডেমি অনুযায়ী)?',['৩৯','৪০','৩৫','৩৮'],0],
+['1-0-9','"রাজপুত্র" কোন সমাস?',['কর্মধারয়','তৎপুরুষ','বহুব্রীহি','দ্বন্দ্ব'],1],['1-0-11','"বই পড়ি" – "বই" কোন কারক?',['কর্তা','কর্ম','করণ','অপাদান'],1],
+['1-0-13','বাংলা ব্যাকরণে বাচ্য কত প্রকার?',['২','৩','৪','৫'],2],['1-0-14','উক্তি কত প্রকার?',['২','৩','৪','৫'],0],
+['2-0-0','৪০০ টাকার ২৫% কত?',['৮০','১০০','১২৫','১৫০'],1],['2-0-1','৩:৫ এর সমান অনুপাত ৯:?',['১০','১৫','১২','২০'],1],['2-0-2','১০০ টাকায় কিনে ১২০ টাকায় বিক্রি করলে লাভ কত %?',['১০%','২০%','২৫%','১২০%'],1],
+['2-0-3','১০০০ টাকার ১০% সরল হারে ২ বছরের সুদ কত?',['১০০','২০০','২১০','১২০'],1],['2-0-4','A একা ১০ দিনে, B একা ১৫ দিনে কাজটি করে। একসঙ্গে কত দিনে?',['৫','৬','৭','৮'],1],
+['2-0-6','স্রোতের অনুকূলে ১২ কিমি/ঘণ্টা, প্রতিকূলে ৮ কিমি/ঘণ্টা। নৌকার বেগ কত?',['২','১০','২০','৪'],1],['2-0-7','৫, ১০, ১৫ এর গড় কত?',['৮','১০','১২','১৫'],1],
+['2-1-0','২³ × ২² = ?',['২⁵','২⁶','৪⁵','৪⁶'],0],['2-1-1','log₂ 8 = ?',['২','৩','৪','১৬'],1],['2-1-3','(a+b)² = ?',['a²+b²','a²+2ab+b²','a²−2ab+b²','2a+2b'],1],
+['2-1-5','x²−5x+6=0 এর মূল দুটি কত?',['১, ৬','২, ৩','−২, −৩','৩, ৪'],1],['2-1-7','১, ৪, ৭, … ধারার ৫ম পদ কত?',['১২','১৩','১৪','১০'],1],['2-1-8','২, ৬, ১৮, … ধারার পরের পদ কত?',['৩৬','৫৪','৪২','২৪'],1],
+['2-2-0','সমকোণী ত্রিভুজের অতিভুজ ৫, এক বাহু ৩ হলে অপর বাহু কত?',['২','৪','৬','৪.৫'],1],['2-2-3','ত্রিভুজের ক্ষেত্রফল কত?',['ভূমি × উচ্চতা','½ × ভূমি × উচ্চতা','২ × ভূমি','ভূমি + উচ্চতা'],1],['2-2-4','ঘনকের এক বাহু ৩ একক হলে আয়তন কত?',['৯','২৭','১৮','৫৪'],1],
+['3-0-1','সংবিধানের প্রথম ভাগের বিষয় কী?',['প্রজাতন্ত্র','মৌলিক অধিকার','আইনসভা','নির্বাচন'],0],['3-0-2','রাষ্ট্র পরিচালনার মূলনীতি সংবিধানের কোন ভাগে?',['প্রথম','দ্বিতীয়','তৃতীয়','চতুর্থ'],1],
+['3-0-3','সংবিধানের তৃতীয় ভাগের বিষয় কী?',['মৌলিক অধিকার','রাষ্ট্র পরিচালনার মূলনীতি','নির্বাহী বিভাগ','বিচার বিভাগ'],0],['3-0-5','জাতীয় সংসদের মোট আসন (সংরক্ষিতসহ) কত?',['৩০০','৩৪৫','৩৫০','৪০০'],2],
+['3-0-9','বাংলাদেশের সংবিধানে মোট ভাগ কয়টি?',['১০','১১','১২','১৩'],1],['3-0-9','সংবিধানে মোট অনুচ্ছেদ কয়টি?',['১৫৩','১৫৪','১৫২','১৫০'],0],
+['3-1-0','ভারত বিভক্তি (দেশভাগ) কত সালে?',['১৯৪৭','১৯৪৮','১৯৫২','১৯৫৪'],0],['3-1-2','ভাষা আন্দোলনের চূড়ান্ত পর্যায় (২১ ফেব্রুয়ারি) কত সালে?',['১৯৪৮','১৯৫২','১৯৫৬','১৯৬২'],1],
+['3-1-3','ছয় দফা কে উত্থাপন করেন?',['ভাসানী','শেখ মুজিবুর রহমান','সোহরাওয়ার্দী','এ কে ফজলুল হক'],1],['3-1-5','পাকিস্তানের সাধারণ নির্বাচন কবে হয়?',['ডিসেম্বর ১৯৭০','মার্চ ১৯৭১','জুন ১৯৭০','জানুয়ারি ১৯৭১'],0],
+['3-1-6','মুজিবনগর সরকারের শপথ গ্রহণ কবে?',['২৬ মার্চ','১০ এপ্রিল','১৭ এপ্রিল','১৬ ডিসেম্বর'],2],['3-1-6','বিজয় দিবস কবে?',['১৬ ডিসেম্বর','২৬ মার্চ','১৭ এপ্রিল','২১ ফেব্রুয়ারি'],0],
+['3-2-0','বাংলাদেশের সর্বশেষ গঠিত (অষ্টম) বিভাগ কোনটি?',['ময়মনসিংহ','রংপুর','সিলেট','বরিশাল'],0],['3-2-1','বাংলাদেশের স্থলসীমানা কোন কোন দেশের সঙ্গে?',['ভারত ও মিয়ানমার','ভারত ও নেপাল','ভারত ও ভুটান','ভারত ও চীন'],0],
+['4-0-0','জাতিসংঘ নিরাপত্তা পরিষদের স্থায়ী সদস্য কয়টি?',['৪','৫','৬','১৫'],1],['4-0-1','UNESCO-র সদর দপ্তর কোথায়?',['প্যারিস','জেনেভা','রোম','নিউইয়র্ক'],0],
+['4-0-2','বিশ্বব্যাংকের সদর দপ্তর কোথায়?',['ওয়াশিংটন ডি.সি.','নিউইয়র্ক','জেনেভা','লন্ডন'],0],['4-0-3','IMF-এর সদর দপ্তর কোথায়?',['ওয়াশিংটন ডি.সি.','জেনেভা','ব্রাসেলস','টোকিও'],0],
+['4-0-4','WTO-এর সদর দপ্তর কোথায়?',['নিউইয়র্ক','জেনেভা','প্যারিস','লন্ডন'],1],['4-0-5','OIC-এর সদর দপ্তর কোথায়?',['রিয়াদ','জেদ্দা','মক্কা','কায়রো'],1],
+['4-0-6','ASEAN-এর সচিবালয় কোথায়?',['জাকার্তা','ব্যাংকক','সিঙ্গাপুর','ম্যানিলা'],0],['4-0-7','BIMSTEC-এর সচিবালয় কোথায়?',['ঢাকা','কাঠমান্ডু','নয়াদিল্লি','ব্যাংকক'],0],
+['4-0-8','SAARC কত সালে প্রতিষ্ঠিত হয়?',['১৯৮০','১৯৮৫','১৯৯০','১৯৭১'],1],['4-1-0','মানবাধিকারের সার্বজনীন ঘোষণা কত সালে?',['১৯৪৫','১৯৪৮','১৯৫০','১৯৬৬'],1],
+['4-1-1','প্যারিস জলবায়ু চুক্তি কত সালে?',['২০১৫','২০১০','২০০৫','১৯৯৭'],0],['4-1-2','ডুরান্ড লাইন কোন দুই দেশের সীমারেখা?',['ভারত-পাকিস্তান','আফগানিস্তান-পাকিস্তান','ভারত-চীন','ভারত-বাংলাদেশ'],1],
+['4-1-3','জিব্রাল্টার প্রণালী কোন দুটিকে যুক্ত করে?',['আটলান্টিক মহাসাগর ও ভূমধ্যসাগর','ভূমধ্যসাগর ও লোহিত সাগর','ভারত ও প্রশান্ত মহাসাগর','কৃষ্ণ সাগর ও ভূমধ্যসাগর'],0],
+['4-2-0','সবচেয়ে বড় মহাদেশ কোনটি?',['আফ্রিকা','এশিয়া','ইউরোপ','উত্তর আমেরিকা'],1],['4-2-1','বিশ্বের বৃহত্তম মহাসাগর কোনটি?',['আটলান্টিক','ভারত','প্রশান্ত','আর্কটিক'],2],
+['4-2-3','হরমুজ প্রণালী কোন দুটি জলভাগকে যুক্ত করে?',['পারস্য উপসাগর ও ওমান উপসাগর','লোহিত সাগর ও ভূমধ্যসাগর','বঙ্গোপসাগর ও আরব সাগর','কৃষ্ণ সাগর ও ভূমধ্যসাগর'],0]];
+const HT=['Since = নির্দিষ্ট সময়ের শুরু (since 2015); For = সময়ের পরিমাণ (for 5 years)।','Neither, each, every-এর পর একবচন ক্রিয়া বসে।','বাংলা ব্যঞ্জনবর্ণ ৩৯টি, স্বরবর্ণ ১১টি; বাচ্য ৪ প্রকার, উক্তি ২ প্রকার।','(a+b)² = a²+2ab+b²; (a−b)² = a²−2ab+b²','সংবিধান: ১১ ভাগ, ১৫৩ অনুচ্ছেদ। প্রথম ভাগ প্রজাতন্ত্র, তৃতীয় ভাগ মৌলিক অধিকার।','ভাষা আন্দোলন ১৯৫২, ছয় দফা ১৯৬৬, মুক্তিযুদ্ধ ১৯৭১।','সদর দপ্তর: বিশ্বব্যাংক ও IMF – ওয়াশিংটন ডি.সি., WTO – জেনেভা, OIC – জেদ্দা, UNESCO – প্যারিস।','নিরাপত্তা পরিষদের স্থায়ী সদস্য ৫টি: যুক্তরাষ্ট্র, যুক্তরাজ্য, ফ্রান্স, রাশিয়া, চীন।','লাভ% = (লাভ ÷ ক্রয়মূল্য) × ১০০; সরল সুদ = আসল × হার × সময়।','বাংলাদেশের স্থলসীমানা শুধু ভারত ও মিয়ানমারের সঙ্গে।'];
+const START=new Date(2026,11,19),DAYS=180,DAILY=2,TOT=360,iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'),addD=(d,n)=>new Date(d.getFullYear(),d.getMonth(),d.getDate()+n),fmt=d=>bn(d.getDate())+' '+MO[d.getMonth()];
+const T=[];let cum=0;S.forEach((s,si)=>{const N=s.g.reduce((a,g)=>a+g[1].length,0),per=s.h/N;s.N=N;s.g.forEach((g,gi)=>g[1].forEach((nm,k)=>{cum+=per;T.push({id:si+'-'+gi+'-'+k,si,gi,nm,h:per,due:addD(START,Math.max(1,Math.ceil(cum/DAILY-1e-9))-1)})}))});
+let st={done:{},log:{},qs:{}};try{st=Object.assign(st,JSON.parse(localStorage.getItem('bcs26')||'{}'))}catch(e){}
+const save=()=>{try{localStorage.setItem('bcs26',JSON.stringify(st))}catch(e){}};
+let tab='d',flt=-1,qz=null;const today=()=>{const n=new Date();return new Date(n.getFullYear(),n.getMonth(),n.getDate())};
+const sum=(a,f)=>a.reduce((x,y)=>x+f(y),0);
+function stats(){const dh=sum(T.filter(t=>st.done[t.id]),t=>t.h),L=Object.values(st.log),lh=sum(L,x=>x.h||0),fh=sum(L,x=>x.f||0),td=today(),el=Math.max(0,Math.min(DAYS,Math.floor((td-START)/864e5)+1)),left=Math.max(1,DAYS-el+(td<START?0:0));
+return{dh,lh,fh,pct:dh/TOT*100,rem:TOT-dh,el,left:td<START?DAYS:Math.max(1,DAYS-el+1),od:T.filter(t=>!st.done[t.id]&&t.due<td).length,dn:T.filter(t=>st.done[t.id]).length,ld:L.length}}
+function bar(p,c){return `<div class="bar"><i style="width:${Math.min(100,p)}%;background:${c}"></i></div>`}
+function dash(){const x=stats(),td=today(),nx=T.filter(t=>!st.done[t.id]).slice(0,3),dl=Math.ceil((START-td)/864e5);let streak=0;for(let i=0;i<400;i++){const k=iso(addD(td,-i));if(st.log[k]&&st.log[k].h>0)streak++;else if(i>0)break;else if(!st.log[k])continue}
+let ch='';for(let i=13;i>=0;i--){const d=addD(td,-i),h=(st.log[iso(d)]||{}).h||0;ch+=`<div title="${fmt(d)}: ${h}ঘণ্টা" style="height:${Math.min(100,h/4*100)}%"></div>`}
+return `<div class="card"><div class="row"><h2>মোট প্রস্তুতি</h2><b style="font-size:26px;color:var(--ac)">${r1(x.pct)}%</b></div>${bar(x.pct,'var(--ac)')}<div class="sub" style="margin:6px 0 0">সম্পন্ন ${r1(x.pct)}% · বাকি ${r1(100-x.pct)}% · ${bn(x.dn)}/${bn(T.length)} টপিক শেষ</div></div>
+<div class="grid g4"><div class="card stat"><b>${r1(x.lh)} ঘণ্টা</b><span>মোট পড়া হয়েছে</span></div><div class="card stat"><b>${r1(x.fh)} ঘণ্টা</b><span>ফোকাসড স্টাডি</span></div><div class="card stat"><b>${r1(x.rem)} ঘণ্টা</b><span>পড়া বাকি (মোট ${bn(TOT)})</span></div><div class="card stat"><b>${r1(x.rem/x.left)} ঘণ্টা</b><span>দৈনিক প্রয়োজন (বাকি ${bn(x.left)} দিন)</span></div>
+<div class="card stat"><b>${r1(x.ld?x.lh/x.ld:0)} ঘণ্টা</b><span>দৈনিক গড়</span></div><div class="card stat"><b>${bn(streak)} দিন</b><span>টানা পড়ার ধারা</span></div><div class="card stat"><b style="color:${x.od?'var(--bad)':'var(--ok)'}">${bn(x.od)}টি</b><span>ডেডলাইন পেরিয়েছে</span></div><div class="card stat"><b>${r1(x.lh?x.fh/x.lh*100:0)}%</b><span>ফোকাস রেট</span></div></div>
+<div class="card"><h2>আজকের লক্ষ্য ${dl>0?'(শুরু '+bn(dl)+' দিন পর)':''}</h2>${nx.map(t=>`<div class="t"><input type="checkbox" onchange="tg('${t.id}')"><div class="n">${t.nm}<small>${S[t.si].n} · ${r1(t.h)} ঘণ্টা · ডেডলাইন ${fmt(t.due)}</small></div></div>`).join('')||'🎉 সব শেষ!'}</div>
+<div class="card"><h2>বিষয়ভিত্তিক অগ্রগতি</h2>${S.map((s,i)=>{const ts=T.filter(t=>t.si==i),d=sum(ts.filter(t=>st.done[t.id]),t=>t.h);return `<div style="margin-bottom:12px"><div class="row"><span>${s.n}</span><span class="sub" style="margin:0">${r1(d)}/${bn(s.h)} ঘণ্টা · ${r1(d/s.h*100)}%</span></div>${bar(d/s.h*100,s.c)}</div>`}).join('')}</div>
+<div class="card"><h2>শেষ ১৪ দিনের পড়া</h2><div class="chart">${ch}</div><div class="sub" style="margin:6px 0 0">লক্ষ্য: দৈনিক ${bn(DAILY)} ঘণ্টা</div></div>`}
+function topics(){const x=today();let h=`<div class="card"><select onchange="flt=+this.value;go()"><option value="-1">সব বিষয়</option>${S.map((s,i)=>`<option value="${i}" ${flt==i?'selected':''}>${s.n}</option>`).join('')}</select></div>`;
+S.forEach((s,si)=>{if(flt>=0&&flt!=si)return;h+=`<div class="card"><h2 style="color:${s.c}">${s.n}</h2>`;s.g.forEach((g,gi)=>{h+=`<h3>${g[0]}</h3>`;T.filter(t=>t.si==si&&t.gi==gi).forEach(t=>{const d=st.done[t.id],od=!d&&t.due<x;h+=`<label class="t ${d?'d':''}" style="color:inherit;font-size:inherit"><input type="checkbox" ${d?'checked':''} onchange="tg('${t.id}')"><div class="n">${t.nm}<small>${r1(t.h)} ঘণ্টা · ডেডলাইন ${fmt(t.due)}</small></div><span class="chip ${d?'ok':od?'bad':''}">${d?'সম্পন্ন':od?'দেরি':'বাকি'}</span></label>`})});h+='</div>'});return h}
+function logv(){const k=iso(today()),e=st.log[k]||{},rows=Object.keys(st.log).sort().reverse().slice(0,30);return `<div class="card"><h2>দৈনিক পড়ার লগ</h2><label>তারিখ</label><input type="date" id="ld" value="${k}" onchange="ldc()"><div class="grid" style="margin-top:8px"><div><label>মোট পড়া (ঘণ্টা)</label><input type="number" id="lh" step="0.25" min="0" max="24" value="${e.h||''}"></div><div><label>ফোকাসড (ঘণ্টা)</label><input type="number" id="lf" step="0.25" min="0" max="24" value="${e.f||''}"></div></div><br><button class="btn p" onclick="sl()">সেভ করুন</button></div><div class="card"><h2>এই তারিখে আরও যোগ করুন</h2><div class="sub">যেমন একটা সেশন শেষ করে ১ ঘণ্টা যোগ করুন; আগের সংখ্যার সঙ্গে যোগ হবে।</div><div class="grid"><div><label>পড়া (ঘণ্টা)</label><input type="number" id="ah" step="0.25" min="0"></div><div><label>ফোকাসড (ঘণ্টা)</label><input type="number" id="af" step="0.25" min="0"></div></div><br><button class="btn p" onclick="al()">যোগ করুন</button></div><div class="card"><h2>সাম্প্রতিক লগ</h2>${rows.map(d=>`<div class="t"><div class="n">${fmt(new Date(d+'T00:00'))}</div><span class="chip">${bn(st.log[d].h||0)} ঘণ্টা</span><span class="chip ok">ফোকাসড ${bn(st.log[d].f||0)}</span></div>`).join('')||'<div class="sub">এখনও কোনো লগ নেই</div>'}</div>`}
+function ldc(){const e=st.log[document.getElementById('ld').value]||{};lh.value=e.h||'';lf.value=e.f||''}
+function sl(){const d=ld.value,h=+lh.value||0,f=Math.min(+lf.value||0,h);if(h>0)st.log[d]={h,f};else delete st.log[d];save();go()}
+const rec=(i,ok)=>{const si=+Q[i][0][0],o=st.qs[si]||{a:0,c:0};o.a++;if(ok)o.c++;st.qs[si]=o;st.w2=st.w2||{};st.w2[i]=ok?0:(st.w2[i]||0)+2;save()};
+const pool=()=>{const dn=new Set(T.filter(t=>st.done[t.id]).map(t=>t.id));return Q.map((q,i)=>i).filter(i=>dn.has(Q[i][0]))};
+const pick=(all,n)=>(all?Q.map((q,i)=>i):pool()).map(i=>[i,Math.random()*(1+((st.w2||{})[i]||0))]).sort((a,b)=>b[1]-a[1]).slice(0,n).map(x=>x[0]);
+const tn=q=>(T.find(t=>t.id==q[0])||{}).nm||'';
+function quiz(){if(!qz){const pc=pool().length;return `<div class="card"><h2>কুইজ</h2><div class="sub">আপনি যে টপিকগুলোতে টিক দিয়েছেন, শুধু সেগুলো থেকে পরীক্ষা-ধরনের প্রশ্ন আসে (এখন ${bn(pc)}টি প্রশ্ন প্রস্তুত, মোট ${bn(Q.length)}টি)। ভুল উত্তর দেওয়া প্রশ্ন আবার আসার সম্ভাবনা বেশি।</div>${pc?'<button class="btn p" onclick="sq(0)">সম্পন্ন টপিক থেকে ৫টি প্রশ্ন</button> ':'<div class="sub" style="color:var(--bad)">এখনও কোনো টপিক সম্পন্ন করেননি। টপিক ট্যাবে টিক দিন।</div>'}<button class="btn" onclick="sq(1)">সব বিষয় থেকে অনুশীলন</button></div><div class="card"><h2>কুইজ ফলাফল</h2>${S.map((s,i)=>{const q=st.qs[i]||{a:0,c:0};return `<div style="margin-bottom:10px"><div class="row"><span>${s.n}</span><span class="sub" style="margin:0">${bn(q.c)}/${bn(q.a)} সঠিক</span></div>${bar(q.a?q.c/q.a*100:0,s.c)}</div>`}).join('')}</div>`}
+if(qz.i>=qz.l.length)return `<div class="card"><h2>কুইজ শেষ</h2><b style="font-size:26px">${bn(qz.s)}/${bn(qz.l.length)}</b><br><br><button class="btn p" onclick="qz=null;go()">ফিরে যান</button></div>`;
+const q=Q[qz.l[qz.i]];return `<div class="card"><div class="sub">${S[+q[0][0]].n} · ${tn(q)} · প্রশ্ন ${bn(qz.i+1)}/${bn(qz.l.length)}</div><h2>${q[1]}</h2>${q[2].map((o,j)=>`<button class="opt ${qz.p==null?'':j==q[3]?'ok':j==qz.p?'bad':''}" onclick="an(${j})">${o}</button>`).join('')}${qz.p!=null?'<button class="btn p" onclick="qz.i++;qz.p=null;go()">পরেরটি</button>':''}</div>`}
+function sq(all){qz={l:pick(all,5),i:0,s:0,p:null};go()}
+function an(j){if(qz.p!=null)return;qz.p=j;const i=qz.l[qz.i],ok=j==Q[i][3];if(ok)qz.s++;rec(i,ok);go()}
+let mq=null,lq=-1;
+function mcq(){const el=document.getElementById('mcq');if(!mq){const p=pick(!pool().length,12).filter(i=>i!=lq),i=p[Math.floor(Math.random()*p.length)];mq={i,p:null}}const q=Q[mq.i];
+el.innerHTML=`<div class="card"><div class="sub" style="margin-bottom:6px">💡 আজকের হিন্ট: ${HT[Math.floor(today()/864e5)%HT.length]}</div><div class="sub">লাইভ MCQ · ${S[+q[0][0]].n}</div><b>${q[1]}</b>${q[2].map((o,j)=>`<button class="opt" style="padding:7px;font-size:14px;${mq.p==null?'':j==q[3]?'border-color:var(--ok)':j==mq.p?'border-color:var(--bad)':''}" onclick="mA(${j})">${o}</button>`).join('')}${mq.p!=null?`<div class="sub">${mq.p==q[3]?'✅ সঠিক!':'❌ ভুল'}</div><button class="btn p" onclick="lq=mq.i;mq=null;mcq()">পরের প্রশ্ন →</button>`:''}</div>`}
+function mA(j){if(mq.p!=null)return;mq.p=j;rec(mq.i,j==Q[mq.i][3]);mcq()}
+function tg(id){if(st.done[id])delete st.done[id];else st.done[id]=iso(today());save();go()}
+const FEEDS=[['দ্য ডেইলি স্টার','https://www.thedailystar.net/frontpage/rss.xml','https://www.thedailystar.net'],['প্রথম আলো','https://www.prothomalo.com/feed/','https://www.prothomalo.com']];
+let NW={};const esc=x=>String(x||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function loadNews(){NW={t:Date.now()};FEEDS.forEach((f,i)=>{fetch('https://api.rss2json.com/v1/api.json?rss_url='+encodeURIComponent(f[1])).then(r=>r.json()).then(j=>{NW[i]=j.items&&j.items.length?{it:j.items}:{err:1}}).catch(()=>{NW[i]={err:1}}).finally(()=>{if(tab=='n'||tab=='j')go()})})}
+function dt(x){const d=new Date(String(x).replace(' ','T'));return isNaN(d)?'':fmt(d)}
+function news(){const k=iso(today()),nr=(st.nr||{})[k];let h=`<div class="card"><label class="t" style="color:inherit;font-size:inherit"><input type="checkbox" ${nr?'checked':''} onchange="st.nr=st.nr||{};st.nr[iso(today())]=this.checked;save();go()"><div class="n">আজকের খবর পড়া হয়েছে<small>দৈনিক খবর পড়ার অভ্যাস ট্র্যাক করুন</small></div></label><button class="btn" onclick="loadNews();go()">🔄 খবর রিফ্রেশ</button></div>`;
+FEEDS.forEach((f,i)=>{const d=NW[i];h+=`<div class="card"><div class="row"><h2>${f[0]}</h2><a class="chip" href="${f[2]}" target="_blank" rel="noopener">সাইট খুলুন ↗</a></div>`;
+if(!d)h+='<div class="sub">লোড হচ্ছে…</div>';else if(d.err)h+='<div class="sub">খবর আনা যায়নি (ইন্টারনেট বা ফ্রি সার্ভিস সমস্যা)। উপরের “সাইট খুলুন” চাপুন।</div>';else h+=d.it.slice(0,12).map(x=>`<div class="t"><div class="n"><a href="${esc(x.link)}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">${esc(x.title)}</a><small>${dt(x.pubDate)}</small></div></div>`).join('');h+='</div>'});return h}
+function al(){const d=ld.value,e=st.log[d]||{h:0,f:0},h=(+ah.value||0),f=(+af.value||0);if(h<=0)return;const H=(e.h||0)+h;st.log[d]={h:H,f:Math.min((e.f||0)+Math.min(f,h),H)};save();go()}
+const TABS={d:['ড্যাশবোর্ড',dash],t:['টপিক',topics],l:['দৈনিক লগ',logv],q:['কুইজ',quiz],n:['আজকের খবর',news]};
+function go(){if((tab=='n'||tab=='j')&&!NW.t)loadNews();document.getElementById('nav').innerHTML=Object.keys(TABS).map(k=>`<button class="${k==tab?'on':''}" onclick="tab='${k}';go()">${TABS[k][0]}</button>`).join('');document.getElementById('v').innerHTML=TABS[tab][1]();document.getElementById('sub').textContent=`শুরু ${fmt(START)} ২০২৬ · শেষ ${fmt(addD(START,DAYS-1))} ২০২৭ · দৈনিক ${bn(DAILY)} ঘণ্টা · মোট ${bn(TOT)} ঘণ্টা`}
+go();mcq();
+</script></body></html>
